@@ -1,9 +1,15 @@
 import { Routes } from '@angular/router';
-import { Home } from './features/home/home';
+import { HomeComponent } from './features/home/home.component';
+import { ContactComponent } from './features/contact/contact.component';
 
 export const routes: Routes = [
   {
     path: "home",
-    component: Home,
+    component: HomeComponent,
+    title: "Home Page"
+  },
+  {
+    path: 'contact',
+    component: ContactComponent,
   }
 ];
