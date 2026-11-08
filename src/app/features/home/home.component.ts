@@ -1,12 +1,9 @@
-import { Component } from '@angular/core';
-import {RouterOutlet} from '@angular/router';
-
+import { Component, inject } from '@angular/core';
 @Component({
-  imports: [
-    RouterOutlet
-  ],
+  imports: [],
   selector: 'app-home',
   styleUrl: './home.component.css',
   templateUrl: './home.component.html',
 })
-export class HomeComponent {}
+export class HomeComponent {
+}

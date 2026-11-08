@@ -1,1 +1,70 @@
 <p>home works!</p>
+<div class="row mb-5" style="min-height: 30rem;">
+  <div class="col-lg-4 py-3 d-flex">
+    <picture class="d-flex m-auto">
+      <source srcset="assets/profile.avif" type="image/avif">
+      <source srcset="assets/profile.jpg" type="image/png">
+      <img class="user-img m-auto" src="assets/profile.jpg" alt="profile photo" height="100%" width="100%">
+    </picture>
+    <!-- <img class="user-img m-auto" src="assets/profile.jpg" alt="profile photo"> -->
+  </div>
+  <div class="col-lg-8 d-flex">
+    <div class="my-auto ms-3">
+
+      <!-- NAME -->
+      <div class="d-flex fs-1 flex-wrap">
+        <div class="fw-bold mt-auto me-2">HI</div>
+        <div class="fw-bold color-important me-3">Mohamed</div>
+
+        <!-- @if (profile.shakeHand) { -->
+          <span class="wave-emoji d-flex">
+                    <img alt="👋" draggable="false" class="mb-2" src="assets/hand.svg" style="height: 1em;">
+                </span>
+        <!--}-->
+
+      </div>
+
+      <!-- ROLES -->
+      <!-- @if (profile.role.length==1) {
+        <div class="fs-3 fw-bold fst-italic color-secundary">{{profile.role[0]}}</div>
+      }
+      @else if (profile.role.length>1) {
+        <app-typed-text [list]="profile.role" class="fs-3 fw-bold fst-italic color-secundary"></app-typed-text>
+      } -->
+
+      <!-- DESCRIPTION -->
+      <div class="fs-5 mt-3 mb-3" >Software Engineer</div>
+
+      <!-- LOCATION -->
+      <!-- @if (profile.location) { -->
+        <div class="d-flex flex-wrap text-muted mb-2">
+          <i class="bi bi-geo-alt-fill me-3 fs-3"></i>
+          <div class="my-auto fs-5 me-2">Germany</div>
+
+          <!-- @if (profile.locationFlag!="") {
+            <img class="my-auto" src="assets/{{profile.locationFlag}}" alt="country" height="20px" width="20px">
+          }
+        </div>
+       } -->
+
+      <!-- FAST CONTACTS -->
+      <!-- @if (profile.fastContacts && contacts.length>1) {
+        <div class="d-flex mb-3">
+          @for (c of contacts; track $index) {
+            <a class="contact-icon" href="{{c.link}}" aria-label="contact link" target="_blank">
+              <i class="{{c.icon}} fs-3 me-4"></i>
+            </a>
+          }
+        </div>
+      } -->
+
+      <!-- CONTACT ME BUTTON -->
+      <button class="btn btn-primary">
+        <a href="#contact">
+          CONTACTME
+          <i class="bi bi-send ms-1"></i>
+        </a>
+      </button>
+    </div>
+  </div>
+</div>
