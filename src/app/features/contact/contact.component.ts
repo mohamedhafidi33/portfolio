@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, computed, inject } from '@angular/core';
+import { ConfigService } from '../../services/config-service';
 
 @Component({
   imports: [],
@@ -6,4 +7,16 @@ import { Component } from '@angular/core';
   styleUrl: './contact.component.css',
   templateUrl: './contact.component.html',
 })
-export class ContactComponent {}
+export class ContactComponent {
+  configService = inject(ConfigService);
+
+  contacts = computed(() => this.getContacts());
+
+  getContacts(){
+    return this.configService.getContacts();
+  }
+
+  openLink(link: string) {
+    window.open(link, '_blank')
+  }
+}
