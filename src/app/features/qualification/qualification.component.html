@@ -1,0 +1,11 @@
+<p>qualification-component works!</p>
+<h2 class="mb-4">{{ title() }}</h2>
+<ul class="timeline ms-3">
+  @for (q of qualifications(); track q) {
+  <li class="timeline-item mb-5">
+    <div class="fw-bold fs-5 mb-1">{{q.degree}}</div>
+    <p class="text-muted mb-1 fw-semibold">{{q.starts + (q.ends?" - " + q.ends:"")}}</p>
+    <p class="text-muted mb-2 fw-bold fst-italic">{{q.university}}</p>
+  </li>
+  }
+</ul>
