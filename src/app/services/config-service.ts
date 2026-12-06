@@ -1,5 +1,5 @@
 import { Service } from '@angular/core';
-import { experiences, contacts } from '../configs/config'
+import { experiences, contacts, qualifications } from '../configs/config'
 
 @Service()
 export class ConfigService {
@@ -10,5 +10,9 @@ export class ConfigService {
 
   getContacts(){
     return contacts;
+  }
+
+  getQualifications(){
+    return qualifications;
   }
 }

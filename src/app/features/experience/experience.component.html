@@ -1,6 +1,8 @@
 <p>experience works!</p>
+<div class="stars"></div>
+<h2 class="mb-4">{{ title() }}</h2>
 <ul class="timeline ms-3">
-  @for (e of experiences(); track e.company){
+  @for (e of experiences(); track e.company) {
   <li class="timeline-item mb-5" >
     <div class="fw-bold fs-5 mb-1">{{e.title}}</div>
     @if (e.starts) {
@@ -9,9 +11,11 @@
     @if (e.company) {
       <p class="text-muted mb-2 fw-bold fst-italic">{{e.company}}</p>
     }
-    @if (e.technologies && e.technologies.length>0) {
+    @if (e.technologies) {
       <ul>
-        <li *ngFor="let k of e.technologies">{{k}}</li>
+        @for (t of e.technologies; track t) {
+          <li>{{ t }}</li>
+        }
       </ul>
     }
   </li>
