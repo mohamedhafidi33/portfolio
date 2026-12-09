@@ -1,0 +1,13 @@
+@media (min-width: 768px) {
+
+  .all-screen,
+  #homeVideo {
+    height: 100vh !important;
+  }
+}
+
+.home-container {
+  background: var(--linear-grad);
+  height: 100vh;
+  min-height: var(--minimum-size-home);
+}
